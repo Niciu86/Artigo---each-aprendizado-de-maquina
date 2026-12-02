@@ -1,0 +1,12 @@
+# Use Python 3.10, 3.11 ou 3.12 em ambiente virtual.
+# Bibliotecas de inferência Sentence Transformers (pesos originais PyTorch).
+# TensorFlow treina o classificador multirrótulo para cada encoder.
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.7
+sentence-transformers>=3.0
+torch>=2.2
+transformers>=4.41
+tensorflow>=2.16
